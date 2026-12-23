@@ -1,0 +1,11 @@
+model,description,parameters,epochs,starts_from,best_epoch,val_mse,val_mr_stft,test_mse,test_mr_stft,training_minutes_t4
+baseline,"course model, constant learning rate",65607190,10,,8,0.00411,1.863,0.00440,1.815,4.8
+no_indices,"diagnostic: nearest-neighbour upsampling, no pooling indices",65607190,10,,8,0.02627,2.772,0.03134,2.872,4.7
+cosine,course model + cosine learning rate,65607190,10,,10,0.00371,1.839,0.00403,1.792,4.8
+mrstft_0.001,cosine + 0.001 x MR-STFT loss,65607190,10,,10,0.00372,1.570,0.00401,1.542,5.5
+mrstft_0.01,cosine + 0.01 x MR-STFT loss,65607190,10,,10,0.00457,1.405,0.00480,1.392,5.4
+long,"cosine + 0.001 x MR-STFT loss, 20 epochs",65607190,20,,20,0.00390,1.547,0.00421,1.521,10.9
+deep,deeper model + cosine learning rate,33051025,10,,10,0.00347,1.761,0.00366,1.709,11.9
+deep_frozen,deep + BatchNorm statistics frozen from epoch 6,33051025,10,,5,0.00545,1.911,0.00574,1.844,11.8
+stage2,"second stage from deep, lr 5e-4, 0.001 x MR-STFT loss",33051025,10,deep,10,0.00290,1.385,0.00311,1.372,12.7
+stage2_frozen,"second stage from deep, lr 5e-4, 0.001 x MR-STFT loss, frozen BatchNorm statistics (final model)",33051025,10,deep,10,0.00266,1.353,0.00284,1.344,12.4

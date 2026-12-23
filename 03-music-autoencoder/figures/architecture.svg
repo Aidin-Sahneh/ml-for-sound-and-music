@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 215" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>Architecture of the final model</title>
+<desc>One second of audio passes three convolution and max-pooling stages and two strided convolution stages, and a linear layer produces 512 values. The decoder mirrors these steps. The positions of the pooling maxima go directly from the encoder to the decoder.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker>
+<style>
+.b{fill:#ffffff;stroke:#666666;stroke-width:1.5}
+.r{fill:#cce3fd;stroke:#257de0;stroke-width:1.5}
+.t{fill:#191919;font-size:15.5px;font-weight:600;text-anchor:middle}
+.s{fill:#444444;font-size:13px;text-anchor:middle}
+.l{fill:none;stroke:#666666;stroke-width:1.5;marker-end:url(#a)}
+.d{fill:none;stroke:#666666;stroke-width:1.5;stroke-dasharray:6 4;marker-end:url(#a)}
+</style>
+</defs>
+<rect width="1000" height="215" fill="#ffffff"/>
+<text class="s" x="500" y="22">positions of the pooling maxima (192,000 per second)</text>
+<path class="d" d="M278 78V34H722V76"/>
+<rect class="b" x="15" y="80" width="140" height="100" rx="6"/>
+<text class="t" x="85" y="118">Waveform</text><text class="s" x="85" y="140">1 s at 16 kHz</text><text class="s" x="85" y="158">16,000 samples</text>
+<rect class="r" x="193" y="80" width="170" height="100" rx="6"/>
+<text class="t" x="278" y="118">Encoder</text><text class="s" x="278" y="140">3 pooling stages,</text><text class="s" x="278" y="158">2 strided stages</text>
+<rect class="r" x="401" y="80" width="198" height="100" rx="6"/>
+<text class="t" x="500" y="118">Bottleneck</text><text class="s" x="500" y="140">512 values</text><text class="s" x="500" y="158">31.25 times fewer</text>
+<rect class="r" x="637" y="80" width="170" height="100" rx="6"/>
+<text class="t" x="722" y="118">Decoder</text><text class="s" x="722" y="140">2 transposed stages,</text><text class="s" x="722" y="158">3 unpooling stages</text>
+<rect class="b" x="845" y="80" width="140" height="100" rx="6"/>
+<text class="t" x="915" y="118">Reconstruction</text><text class="s" x="915" y="140">16,000 samples</text>
+<path class="l" d="M155 130H191"/><path class="l" d="M363 130H399"/><path class="l" d="M599 130H635"/><path class="l" d="M807 130H843"/>
+</svg>
