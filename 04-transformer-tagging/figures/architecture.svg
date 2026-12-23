@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>Model architecture</title>
+<desc>A 3 second mel-spectrogram is cut into 408 half-overlapped patches. Learned frequency and time positions are added. Six transformer blocks process the patches, the tokens are averaged, and two linear layers predict 50 tags with sigmoid outputs.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker>
+<style>
+.b{fill:#ffffff;stroke:#666666;stroke-width:1.5}
+.r{fill:#cce3fd;stroke:#257de0;stroke-width:1.5}
+.t{fill:#191919;font-size:15.5px;font-weight:600;text-anchor:middle}
+.s{fill:#444444;font-size:13px;text-anchor:middle}
+.l{fill:none;stroke:#666666;stroke-width:1.5;marker-end:url(#a)}
+</style>
+</defs>
+<rect width="1000" height="170" fill="#ffffff"/>
+<rect class="b" x="15" y="35" width="150" height="100" rx="6"/>
+<text class="t" x="90" y="73">Mel-spectrogram</text><text class="s" x="90" y="95">3 s, 64 bands</text><text class="s" x="90" y="113">94 frames</text>
+<rect class="r" x="203" y="35" width="140" height="100" rx="6"/>
+<text class="t" x="273" y="73">Patches</text><text class="s" x="273" y="95">8 x 8, stride 4</text><text class="s" x="273" y="113">408 tokens</text>
+<rect class="r" x="381" y="35" width="150" height="100" rx="6"/>
+<text class="t" x="456" y="73">Positions</text><text class="s" x="456" y="95">learned tables for</text><text class="s" x="456" y="113">frequency and time</text>
+<rect class="r" x="569" y="35" width="170" height="100" rx="6"/>
+<text class="t" x="654" y="73">Transformer</text><text class="s" x="654" y="95">6 blocks, 6 heads</text><text class="s" x="654" y="113">192 dimensions</text>
+<rect class="r" x="777" y="35" width="208" height="100" rx="6"/>
+<text class="t" x="881" y="73">50 tag probabilities</text><text class="s" x="881" y="95">token average, two linear</text><text class="s" x="881" y="113">layers, sigmoid</text>
+<path class="l" d="M165 85H201"/><path class="l" d="M343 85H379"/><path class="l" d="M531 85H567"/><path class="l" d="M739 85H775"/>
+</svg>
