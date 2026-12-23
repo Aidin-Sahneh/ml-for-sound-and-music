@@ -1,0 +1,9 @@
+torch>=2.6
+torchaudio
+torchcodec
+numpy
+tqdm
+datasets[audio]==3.0.0
+sentence-transformers
+omar-rq
+matplotlib
