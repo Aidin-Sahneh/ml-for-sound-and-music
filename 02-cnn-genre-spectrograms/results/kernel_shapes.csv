@@ -1,0 +1,5 @@
+first_layer,parameters,train_mean,test_mean,test_std,train_seconds
+square 3x3,391946,0.985,0.802,0.012,55.401
+frequency + time (Pons-style),394058,0.981,0.775,0.010,64.670
+frequency 31x1 (timbre),394058,0.986,0.755,0.010,61.804
+time 1x31 (temporal),394058,0.965,0.753,0.016,58.890

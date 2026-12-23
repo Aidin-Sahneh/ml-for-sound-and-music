@@ -1,0 +1,11 @@
+first,second,both_wrong,jaccard,same_wrong_label,only_first_wrong,only_second_wrong,mcnemar_p
+CNN from scratch,VGG16 fine-tuned,20,0.364,9,18,17,1.000
+CNN from scratch,MLP,23,0.348,9,15,28,0.066
+CNN from scratch,logistic regression,22,0.324,10,16,30,0.054
+CNN from scratch,random forest,32,0.432,11,6,36,0.000
+VGG16 fine-tuned,MLP,24,0.375,8,13,27,0.038
+VGG16 fine-tuned,logistic regression,21,0.309,10,16,31,0.040
+VGG16 fine-tuned,random forest,28,0.364,14,9,40,0.000
+MLP,logistic regression,37,0.561,27,14,15,1.000
+MLP,random forest,39,0.488,21,12,29,0.012
+logistic regression,random forest,39,0.481,25,13,29,0.020

@@ -1,0 +1,15 @@
+model,input,test_accuracy,parameters,train_seconds,inference_ms_200_songs,size_kb
+CNN from scratch,mel-spectrogram,0.810,391946,54.079,130.140,1534.820
+VGG16 fine-tuned,mel-spectrogram,0.815,14719818,165.791,1184.936,57499.289
+logistic regression,descriptors,0.740,,0.183,3.790,7.641
+k-NN,descriptors,0.665,,0.161,4.924,365.133
+decision tree,descriptors,0.505,,0.171,2.738,40.521
+random forest,descriptors,0.660,,0.731,10.602,4928.096
+MLP,descriptors,0.745,,2.530,4.499,231.225
+CNN + MLP,ensemble,0.820,,,,
+CNN + logistic regression,ensemble,0.805,,,,
+CNN + VGG16,ensemble,0.840,,,,
+CNN + VGG16 + MLP,ensemble,0.860,,,,
+CNN + VGG16 + MLP + logistic regression,ensemble,0.830,,,,
+frozen CLAP + logistic regression,waveform,0.870,,,,
+frozen VGG16 + logistic regression,mel-spectrogram,0.615,,,,

@@ -1,0 +1,24 @@
+procedure,blocks,base_filters,parameters,train_accuracy,validation_accuracy,test_accuracy,epochs,train_seconds
+"A: constant lr, best epoch",1,16,650,0.329,0.381,,40,9
+"A: constant lr, best epoch",2,16,5514,0.526,0.569,,30,18
+"A: constant lr, best epoch",2,32,20234,0.577,0.637,,31,38
+"A: constant lr, best epoch",3,16,24458,0.682,0.650,,35,27
+"A: constant lr, best epoch",3,32,94986,0.696,0.706,,35,49
+"A: constant lr, best epoch",3,64,374282,0.582,0.606,,22,112
+"A: constant lr, best epoch",4,32,391946,0.831,0.681,,26,62
+"A: constant lr, best epoch",4,64,1558026,0.756,0.663,,16,146
+"B: cosine schedule, last epoch",2,32,20234,0.521,0.531,,30,29
+"B: cosine schedule, last epoch",3,16,24458,0.631,0.644,,30,19
+"B: cosine schedule, last epoch",3,32,94986,0.751,0.725,,30,38
+"B: cosine schedule, last epoch",4,16,99210,0.903,0.762,,30,22
+"B: cosine schedule, last epoch",4,32,391946,0.978,0.806,,30,46
+"B: cosine schedule, last epoch",5,16,396170,1.000,0.794,,30,24
+"B, trained on 799 songs",1,16,650,0.295,,0.280,30,9
+"B, trained on 799 songs",2,16,5514,0.501,,0.530,30,20
+"B, trained on 799 songs",2,32,20234,0.556,,0.580,30,32
+"B, trained on 799 songs",3,16,24458,0.665,,0.640,30,22
+"B, trained on 799 songs",3,32,94986,0.786,,0.740,30,45
+"B, trained on 799 songs",4,16,99210,0.899,,0.780,30,25
+"B, trained on 799 songs",4,32,391946,0.986,,0.815,30,54
+"B, trained on 799 songs",5,16,396170,0.999,,0.795,30,28
+"B, trained on 799 songs",4,64,1558026,0.994,,0.800,30,127

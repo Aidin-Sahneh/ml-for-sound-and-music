@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>The compared approaches</title>
+<desc>Each song is used in three forms. The mel-spectrogram goes to a CNN trained from scratch and to a fine-tuned VGG16. The 57 descriptors go to five classical models. The waveform goes to a frozen CLAP model with logistic regression. The probabilities of the CNN, VGG16 and the MLP are averaged in an ensemble.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker>
+<style>
+.b{fill:#ffffff;stroke:#666666;stroke-width:1.5}
+.r{fill:#cce3fd;stroke:#257de0;stroke-width:1.5}
+.t{fill:#191919;font-size:15.5px;font-weight:600;text-anchor:middle}
+.s{fill:#444444;font-size:13px;text-anchor:middle}
+.l{fill:none;stroke:#666666;stroke-width:1.5;marker-end:url(#a)}
+</style>
+</defs>
+<rect width="1000" height="330" fill="#ffffff"/>
+<rect class="b" x="15" y="125" width="130" height="80" rx="6"/>
+<text class="t" x="80" y="160">Song</text><text class="s" x="80" y="182">30 s, 10 genres</text>
+<rect class="b" x="205" y="40" width="190" height="70" rx="6"/>
+<text class="t" x="300" y="71">Mel-spectrogram</text><text class="s" x="300" y="92">image, 128 × 192</text>
+<rect class="b" x="205" y="145" width="190" height="70" rx="6"/>
+<text class="t" x="300" y="176">Descriptors</text><text class="s" x="300" y="197">57 values per song</text>
+<rect class="b" x="205" y="245" width="190" height="70" rx="6"/>
+<text class="t" x="300" y="276">Waveform</text><text class="s" x="300" y="297">48 kHz, 3 parts of 10 s</text>
+<rect class="r" x="460" y="10" width="270" height="55" rx="6"/>
+<text class="t" x="595" y="33">CNN from scratch</text><text class="s" x="595" y="53">4 blocks, 0.39 M parameters</text>
+<rect class="r" x="460" y="80" width="270" height="55" rx="6"/>
+<text class="t" x="595" y="103">VGG16, fine-tuned</text><text class="s" x="595" y="123">pretrained on photos, 14.7 M</text>
+<rect class="r" x="460" y="150" width="270" height="60" rx="6"/>
+<text class="t" x="595" y="175">MLP</text><text class="s" x="595" y="196">and four other classical models</text>
+<rect class="r" x="460" y="245" width="270" height="70" rx="6"/>
+<text class="t" x="595" y="276">CLAP, frozen</text><text class="s" x="595" y="297">pretrained on audio, + logistic regression</text>
+<rect class="b" x="800" y="65" width="185" height="85" rx="6"/>
+<text class="t" x="892" y="103">Ensemble</text><text class="s" x="892" y="125">mean of 3 probabilities</text>
+<path class="l" d="M145 150L203 80"/><path class="l" d="M145 165L203 178"/><path class="l" d="M145 180L203 275"/>
+<path class="l" d="M395 68L458 40"/><path class="l" d="M395 82L458 106"/><path class="l" d="M395 180H458"/><path class="l" d="M395 280H458"/>
+<path class="l" d="M730 38L798 85"/><path class="l" d="M730 107H798"/><path class="l" d="M730 178L798 130"/>
+</svg>

@@ -1,0 +1,13 @@
+model,training_songs,repetitions,test_mean,test_std
+CNN from scratch,79,3,0.575,0.035
+CNN from scratch,199,3,0.675,0.020
+CNN from scratch,399,3,0.757,0.023
+CNN from scratch,799,1,0.810,
+logistic regression,79,3,0.517,0.014
+logistic regression,199,3,0.627,0.008
+logistic regression,399,3,0.685,0.030
+logistic regression,799,1,0.740,
+MLP,79,3,0.518,0.015
+MLP,199,3,0.623,0.036
+MLP,399,3,0.702,0.018
+MLP,799,1,0.745,

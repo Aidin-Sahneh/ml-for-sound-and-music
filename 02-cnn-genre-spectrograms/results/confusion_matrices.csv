@@ -1,0 +1,41 @@
+model,true,blues,classical,country,disco,hiphop,jazz,metal,pop,reggae,rock
+CNN from scratch,blues,15,0,1,2,0,0,0,0,2,0
+CNN from scratch,classical,0,18,0,0,0,1,0,0,0,1
+CNN from scratch,country,2,0,17,0,0,0,0,0,0,1
+CNN from scratch,disco,0,1,0,14,2,0,0,0,1,2
+CNN from scratch,hiphop,0,0,0,1,17,0,0,1,0,1
+CNN from scratch,jazz,0,0,0,0,0,20,0,0,0,0
+CNN from scratch,metal,0,0,0,0,0,0,20,0,0,0
+CNN from scratch,pop,0,0,1,1,0,0,0,17,0,1
+CNN from scratch,reggae,0,0,0,2,2,0,0,1,13,2
+CNN from scratch,rock,0,0,4,0,0,0,1,4,0,11
+VGG16 fine-tuned,blues,15,0,0,1,0,1,0,0,2,1
+VGG16 fine-tuned,classical,0,20,0,0,0,0,0,0,0,0
+VGG16 fine-tuned,country,1,0,15,0,0,0,1,0,0,3
+VGG16 fine-tuned,disco,1,0,0,12,2,1,0,3,1,0
+VGG16 fine-tuned,hiphop,0,0,0,0,17,0,0,0,2,1
+VGG16 fine-tuned,jazz,0,0,0,0,0,20,0,0,0,0
+VGG16 fine-tuned,metal,2,0,0,0,0,0,16,0,0,2
+VGG16 fine-tuned,pop,0,0,0,0,1,0,0,17,0,2
+VGG16 fine-tuned,reggae,0,0,0,0,1,0,0,2,15,2
+VGG16 fine-tuned,rock,0,0,1,0,0,0,0,3,0,16
+MLP,blues,17,0,1,0,1,0,0,0,0,1
+MLP,classical,0,18,0,0,0,2,0,0,0,0
+MLP,country,1,0,16,0,0,0,0,0,1,2
+MLP,disco,0,1,0,10,2,0,0,4,1,2
+MLP,hiphop,1,0,0,1,16,0,1,0,1,0
+MLP,jazz,0,1,0,0,0,19,0,0,0,0
+MLP,metal,3,0,0,0,1,1,13,0,1,1
+MLP,pop,0,0,1,2,1,0,0,14,2,0
+MLP,reggae,0,0,0,0,1,0,0,1,14,4
+MLP,rock,0,0,3,1,0,1,1,2,0,12
+frozen CLAP + logistic regression,blues,19,0,0,0,0,0,0,0,1,0
+frozen CLAP + logistic regression,classical,0,20,0,0,0,0,0,0,0,0
+frozen CLAP + logistic regression,country,2,0,16,0,0,0,0,0,0,2
+frozen CLAP + logistic regression,disco,0,1,0,15,0,0,0,3,1,0
+frozen CLAP + logistic regression,hiphop,0,0,0,0,18,0,0,1,1,0
+frozen CLAP + logistic regression,jazz,0,0,0,0,0,20,0,0,0,0
+frozen CLAP + logistic regression,metal,0,0,0,0,0,0,20,0,0,0
+frozen CLAP + logistic regression,pop,0,0,1,1,0,0,0,17,0,1
+frozen CLAP + logistic regression,reggae,1,0,1,1,0,0,0,0,17,0
+frozen CLAP + logistic regression,rock,2,0,2,1,0,0,1,2,0,12
