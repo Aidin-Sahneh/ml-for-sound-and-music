@@ -12,4 +12,4 @@ A CNN trained from scratch and a fine-tuned VGG16 on GTZAN mel-spectrograms, com
 | CNN from scratch | 0.810 | 0.765 ± 0.021 |
 | MLP on descriptors | 0.745 | 0.734 ± 0.036 |
 
-Code, notebook and full results will be added to this folder.
+The notebook is already online: [public version on Kaggle](https://www.kaggle.com/code/aidinshn/machine-learning-lab-2-aidin-sahneh). Code, notebook and full results will be added to this folder.

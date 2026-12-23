@@ -1,6 +1,6 @@
 # Text-to-music retrieval
 
-Given a sentence such as "a calm solo piano piece, slow and melancholic", the system ranks a collection of songs by how well they match it. The model follows the CLAP approach: audio and text are projected into a shared space with a contrastive loss. It is trained on MusicCaps and tested on Song Describer (746 captions, 547 songs).
+Given a sentence such as "a calm solo piano piece, slow and melancholic", the system ranks a collection of songs by how well they match it. The model follows the CLAP approach: audio and text are projected into a shared space with a contrastive loss. It is trained on MusicCaps and tested on Song Describer (746 captions, 547 songs). The project starts from the CLAP model of the [course notebook](https://github.com/MTG/machine_learning_for_sound_and_music_25) and improves it step by step.
 
 ![Model architecture](figures/architecture.svg)
 
