@@ -8,7 +8,7 @@ Each folder is self-contained, with its own README, code and results.
 
 | # | Project | Task and data | Main result | Reference point |
 |---|---|---|---|---|
-| 1 | [Genre classification with audio descriptors](01-genre-classification/) | 10 genres, Essentia and GTZAN descriptors | accuracy 0.857 ± 0.041 (MLP, 10-fold) | decision tree: 0.52 to 0.64 across tables |
+| 1 | [Genre classification with audio descriptors](01-genre-classification/) | 10 genres, Essentia and GTZAN descriptors | accuracy 0.857 ± 0.041 (MLP, 10-fold) | decision tree: 0.640 |
 | 2 | [Genre classification with CNNs](02-cnn-genre-spectrograms/) | 10 genres, GTZAN mel-spectrograms | accuracy 0.810 (CNN from scratch), 0.870 (frozen CLAP features) | best descriptor model: 0.745 |
 | 3 | [Music autoencoder](03-music-autoencoder/) | waveform reconstruction, MagnaTagATune | validation MSE 0.00266 | course model: 0.00411 |
 | 4 | [Music tagging with a transformer](04-transformer-tagging/) | 50 tags, MagnaTagATune | ROC-AUC 0.897, PR-AUC 0.368 | course model: 0.867, 0.313 |

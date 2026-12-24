@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 245" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>Nested cross-validation</title>
+<desc>The descriptor table is split into ten folds. On the nine training folds, an inner cross-validation with three folds selects one of six preprocessing options. The selected pipeline is fitted on the nine folds and scored on the held-out fold. The result is the mean of ten test scores.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker>
+<style>
+.b{fill:#ffffff;stroke:#666666;stroke-width:1.5}
+.r{fill:#cce3fd;stroke:#257de0;stroke-width:1.5}
+.o{fill:none;stroke:#666666;stroke-width:1.5;stroke-dasharray:6 4}
+.t{fill:#191919;font-size:15.5px;font-weight:600;text-anchor:middle}
+.s{fill:#444444;font-size:13px;text-anchor:middle}
+.l{fill:none;stroke:#666666;stroke-width:1.5;marker-end:url(#a)}
+</style>
+</defs>
+<rect width="1000" height="245" fill="#ffffff"/>
+<rect class="o" x="190" y="12" width="625" height="221" rx="8"/>
+<text class="s" x="502" y="34">repeated 10 times, each fold is the test fold once</text>
+<rect class="b" x="15" y="85" width="140" height="90" rx="6"/>
+<text class="t" x="85" y="124">Descriptors</text><text class="s" x="85" y="146">one row per excerpt</text>
+<rect class="b" x="210" y="50" width="130" height="80" rx="6"/>
+<text class="t" x="275" y="86">9 folds</text><text class="s" x="275" y="107">training</text>
+<rect class="b" x="210" y="150" width="130" height="70" rx="6"/>
+<text class="t" x="275" y="181">1 fold</text><text class="s" x="275" y="202">test</text>
+<rect class="r" x="380" y="50" width="200" height="80" rx="6"/>
+<text class="t" x="480" y="78">Inner 3-fold search</text><text class="s" x="480" y="99">selects 1 of 6</text><text class="s" x="480" y="116">preprocessing options</text>
+<rect class="r" x="620" y="50" width="178" height="80" rx="6"/>
+<text class="t" x="709" y="78">Preprocessing + model</text><text class="s" x="709" y="99">fitted again on</text><text class="s" x="709" y="116">all 9 training folds</text>
+<rect class="b" x="620" y="150" width="178" height="70" rx="6"/>
+<text class="t" x="709" y="181">Test accuracy</text><text class="s" x="709" y="202">of this fold</text>
+<rect class="b" x="850" y="140" width="135" height="90" rx="6"/>
+<text class="t" x="917" y="179">Result</text><text class="s" x="917" y="201">mean of 10 folds</text>
+<path class="l" d="M155 120H172V90H208"/><path class="l" d="M155 140H172V185H208"/>
+<path class="l" d="M340 90H378"/><path class="l" d="M580 90H618"/><path class="l" d="M709 130V148"/><path class="l" d="M340 185H618"/><path class="l" d="M798 185H848"/>
+</svg>

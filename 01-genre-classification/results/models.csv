@@ -1,0 +1,63 @@
+table,cv,model,setup,train_accuracy,test_accuracy,test_std,gap,macro_f1,most_chosen,chosen_folds
+essentia,stratified,logistic regression,full,0.998210,0.831818,0.043199,0.166391,0.832705,,
+essentia,stratified,logistic regression,reduced,0.998210,0.835838,0.043527,0.162371,0.836926,,
+essentia,stratified,logistic regression,tuned,0.986796,0.843859,0.039033,0.142937,0.843538,,
+essentia,stratified,k-NN,full,0.816155,0.729990,0.047019,0.086166,0.732262,,
+essentia,stratified,k-NN,reduced,0.817612,0.718939,0.045297,0.098672,0.720016,,
+essentia,stratified,decision tree,full,0.933983,0.640364,0.038715,0.293619,0.642040,,
+essentia,stratified,decision tree,reduced,0.933200,0.622212,0.051267,0.310988,0.624429,,
+essentia,stratified,random forest,full,0.999105,0.798424,0.051180,0.200681,0.798315,,
+essentia,stratified,random forest,reduced,0.999105,0.799515,0.051862,0.199590,0.799510,,
+essentia,stratified,MLP,full,0.999105,0.847879,0.029618,0.151226,0.848645,,
+essentia,stratified,MLP,reduced,0.999105,0.831808,0.031372,0.167297,0.832553,,
+essentia,stratified,MLP,tuned,0.999105,0.848889,0.030134,0.150216,0.849773,,
+essentia,stratified,logistic regression,nested,0.998993,0.847899,0.032119,0.151094,0.848761,yeo_johnson,9
+essentia,stratified,k-NN,nested,0.845472,0.756222,0.041951,0.089250,0.754281,yeo_johnson,10
+essentia,stratified,decision tree,nested,0.940921,0.620263,0.037946,0.320658,0.620966,correlation_0.90,4
+essentia,stratified,random forest,nested,0.999105,0.794414,0.048746,0.204691,0.794378,standard,6
+essentia,stratified,MLP,nested,0.999105,0.856909,0.041289,0.142196,0.857787,yeo_johnson,10
+gtzan_30s,stratified,logistic regression,full,0.878222,0.721,0.039862,0.157222,0.721139,,
+gtzan_30s,stratified,k-NN,full,0.805889,0.679,0.042059,0.126889,0.679234,,
+gtzan_30s,stratified,decision tree,full,0.882667,0.525,0.053151,0.357667,0.531612,,
+gtzan_30s,stratified,random forest,full,0.999111,0.716,0.048415,0.283111,0.713531,,
+gtzan_30s,stratified,MLP,full,0.999111,0.735,0.047170,0.264111,0.735307,,
+gtzan_30s,stratified,logistic regression,reduced,0.877222,0.722,0.039446,0.155222,0.721879,,
+gtzan_30s,stratified,k-NN,reduced,0.807444,0.683,0.042907,0.124444,0.683289,,
+gtzan_30s,stratified,decision tree,reduced,0.883000,0.530,0.061644,0.353000,0.535460,,
+gtzan_30s,stratified,random forest,reduced,0.999111,0.708,0.033106,0.291111,0.705480,,
+gtzan_30s,stratified,MLP,reduced,0.999111,0.737,0.044057,0.262111,0.737058,,
+gtzan_30s,stratified,logistic regression,nested,0.885222,0.722,0.050557,0.163222,0.721924,yeo_johnson,8
+gtzan_30s,stratified,k-NN,nested,0.805222,0.668,0.047917,0.137222,0.667370,yeo_johnson,6
+gtzan_30s,stratified,decision tree,nested,0.882333,0.523,0.045177,0.359333,0.528804,standard,5
+gtzan_30s,stratified,random forest,nested,0.999111,0.723,0.034943,0.276111,0.721086,correlation_0.90,7
+gtzan_30s,stratified,MLP,nested,0.999111,0.739,0.057871,0.260111,0.739371,yeo_johnson,9
+gtzan_3s,grouped_by_song,logistic regression,full,0.745835,0.670569,0.039925,0.075265,0.668683,,
+gtzan_3s,grouped_by_song,k-NN,full,0.944600,0.675680,0.039357,0.268920,0.676512,,
+gtzan_3s,grouped_by_song,decision tree,full,0.738360,0.522523,0.014525,0.215838,0.526479,,
+gtzan_3s,grouped_by_song,random forest,full,0.999110,0.704905,0.021736,0.294205,0.701984,,
+gtzan_3s,grouped_by_song,MLP,full,0.999055,0.706402,0.029892,0.292652,0.706077,,
+gtzan_3s,grouped_by_song,logistic regression,reduced,0.745056,0.670270,0.039208,0.074787,0.668410,,
+gtzan_3s,grouped_by_song,k-NN,reduced,0.944811,0.676782,0.040682,0.268030,0.677535,,
+gtzan_3s,grouped_by_song,decision tree,reduced,0.738005,0.524425,0.017776,0.213579,0.528667,,
+gtzan_3s,grouped_by_song,random forest,reduced,0.999110,0.707406,0.019170,0.291705,0.704145,,
+gtzan_3s,grouped_by_song,MLP,reduced,0.999110,0.698496,0.030012,0.300614,0.697938,,
+gtzan_3s,grouped_by_song,logistic regression,nested,0.753687,0.678075,0.029426,0.075612,0.676057,yeo_johnson,10
+gtzan_3s,grouped_by_song,k-NN,nested,0.954254,0.683084,0.034661,0.271170,0.683665,yeo_johnson,10
+gtzan_3s,grouped_by_song,decision tree,nested,0.734946,0.522923,0.016877,0.212023,0.527916,correlation_0.90,5
+gtzan_3s,grouped_by_song,random forest,nested,0.999110,0.708907,0.017015,0.290203,0.706124,correlation_0.90,10
+gtzan_3s,grouped_by_song,MLP,nested,0.999055,0.712209,0.030748,0.286846,0.712103,yeo_johnson,7
+gtzan_3s,ungrouped,logistic regression,full,0.742754,0.724024,0.017471,0.018730,0.722438,,
+gtzan_3s,ungrouped,k-NN,full,0.940607,0.893193,0.008447,0.047414,0.893111,,
+gtzan_3s,ungrouped,decision tree,full,0.736069,0.614114,0.009769,0.121955,0.616829,,
+gtzan_3s,ungrouped,random forest,full,0.999110,0.877477,0.009456,0.121633,0.876830,,
+gtzan_3s,ungrouped,MLP,full,0.999055,0.876977,0.008380,0.122078,0.876721,,
+gtzan_3s,ungrouped,logistic regression,reduced,0.741764,0.724124,0.017500,0.017640,0.722482,,
+gtzan_3s,ungrouped,k-NN,reduced,0.940830,0.891091,0.007841,0.049739,0.890993,,
+gtzan_3s,ungrouped,decision tree,reduced,0.735547,0.613313,0.013036,0.122233,0.616546,,
+gtzan_3s,ungrouped,random forest,reduced,0.999110,0.875075,0.004796,0.124035,0.874481,,
+gtzan_3s,ungrouped,MLP,reduced,0.999099,0.876777,0.008088,0.122322,0.876630,,
+gtzan_3s,ungrouped,logistic regression,nested,0.751752,0.732633,0.017020,0.019119,0.730990,yeo_johnson,10
+gtzan_3s,ungrouped,k-NN,nested,0.949650,0.905105,0.007905,0.044545,0.904832,yeo_johnson,10
+gtzan_3s,ungrouped,decision tree,nested,0.735625,0.613914,0.011192,0.121711,0.616772,standard,7
+gtzan_3s,ungrouped,random forest,nested,0.999110,0.879279,0.010529,0.119831,0.878615,correlation_0.90,5
+gtzan_3s,ungrouped,MLP,nested,0.999043,0.877177,0.011475,0.121866,0.877002,yeo_johnson,8
