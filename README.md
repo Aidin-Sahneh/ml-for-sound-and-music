@@ -1,37 +1,30 @@
 # Machine Learning for Sound and Music
 
-Five projects on machine learning for music audio, from hand-crafted descriptors to a joint text-audio model. They were developed for the course *Machine Learning for Sound and Music* of the Master in Sound and Music Computing, Universitat Pompeu Fabra (Barcelona), 2026.
+Five projects on machine learning for music audio, from hand-crafted descriptors to a joint text-audio model. They were developed in 2026 for the course *Machine Learning for Sound and Music*, taught by the Music Technology Group ([@MTG](https://github.com/MTG)) in the [Master in Sound and Music Computing](https://www.upf.edu/web/smc) at Universitat Pompeu Fabra, Barcelona. Two projects build on open tools of the group: [Essentia](https://essentia.upf.edu) descriptors in project 1 and the [OMAR-RQ](https://github.com/MTG/omar-rq) audio encoder in project 5.
 
 Each folder is self-contained, with its own README, code and results.
 
+![One second of music and its reconstruction by the autoencoder of project 3](figures/front.png)
+
+*One second of music (left) and the same second after the [autoencoder](03-music-autoencoder/) of project 3 (right), as spectrograms.*
+
 ## Projects
 
-| # | Project | Task and data | Main result | Reference point |
-|---|---|---|---|---|
-| 1 | [Genre classification with audio descriptors](01-genre-classification/) | 10 genres, Essentia and GTZAN descriptors | accuracy 0.857 ± 0.041 (MLP, 10-fold) | decision tree: 0.640 |
-| 2 | [Genre classification with CNNs](02-cnn-genre-spectrograms/) | 10 genres, GTZAN mel-spectrograms | mean accuracy over 5 splits: 0.765 (CNN from scratch), 0.824 (ensemble) | best descriptor model: 0.734 |
-| 3 | [Music autoencoder](03-music-autoencoder/) | waveform reconstruction, MagnaTagATune | test MSE 0.00284 | course model: 0.00440 |
-| 4 | [Music tagging with a transformer](04-transformer-tagging/) | 50 tags, MagnaTagATune | ROC-AUC 0.897, PR-AUC 0.368 | course model: 0.867, 0.313 |
-| 5 | [Text-to-music retrieval](05-text-to-music-retrieval/) | MusicCaps (training), Song Describer (test) | Recall@10 0.416, median rank 15 | course model: 0.274, 34 |
+| Project | Approach | Metric | Reference | Result |
+|:--|:--|:--|--:|--:|
+| [**1. Genre from audio descriptors**](01-genre-classification/) | five classical models, nested cross-validation | accuracy, 10 folds | 0.640 | **0.857** |
+| [**2. Genre from spectrograms**](02-cnn-genre-spectrograms/) | CNN from scratch, VGG16 and an ensemble | accuracy, 5 splits | 0.734 | **0.824** |
+| [**3. Music autoencoder**](03-music-autoencoder/) | convolutional network on the waveform | MSE, lower is better | 0.00440 | **0.00284** |
+| [**4. Music tagging**](04-transformer-tagging/) | transformer encoder, 50 tags | PR-AUC | 0.313 | **0.368** |
+| [**5. Text-to-music retrieval**](05-text-to-music-retrieval/) | contrastive text-audio model | Recall@10 | 0.274 | **0.416** |
 
-Accuracies of projects 1 and 2 come from different descriptor tables and protocols and are not directly comparable. In project 2, all models of the row were tested on the same songs.
+The reference is a decision tree in project 1, the best descriptor model in project 2, and the model of the course notebook in projects 3 to 5. All values are test results. Projects 1 and 2 use different data tables and protocols, so their accuracies are not directly comparable.
 
 ## Evaluation principles
 
 - Hyperparameters are chosen on validation data or inside cross-validation folds. Where a test score was seen before the final model, the README of the project says so.
 - When a song is cut into several excerpts, the excerpts stay on the same side of the split.
 - Each project states how many random seeds, splits or folds support its numbers, and which experiments did not help.
-
-## Repository structure
-
-```
-ml-for-sound-and-music/
-├── 01-genre-classification/
-├── 02-cnn-genre-spectrograms/
-├── 03-music-autoencoder/
-├── 04-transformer-tagging/
-└── 05-text-to-music-retrieval/
-```
 
 ## Data
 
