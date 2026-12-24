@@ -4,9 +4,9 @@ Five projects on machine learning for music audio, from hand-crafted descriptors
 
 Each folder is self-contained, with its own README, code and results.
 
-![One second of music and its reconstruction by the autoencoder of project 3](figures/front.png)
+![Waveform, mel-spectrogram and chroma of the same clip, with the projects that use each form](figures/front.png)
 
-*One second of music (left) and the same second after the [autoencoder](03-music-autoencoder/) of project 3 (right), as spectrograms.*
+*Eight seconds of the song "Waterfall" by Barbara Leoni, from the MagnaTagATune dataset, in the three forms that the projects work with.*
 
 ## Projects
 
